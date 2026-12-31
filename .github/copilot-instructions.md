@@ -33,7 +33,7 @@ python -m unittest discover tests
 - **The pruning rule is defined in `docs/adr/0002-what-counts-as-a-dead-end.md`.** Change the ADR, the tests and the code together, and run the tests after any change to `road_pruning.py`.
 - **The calm score is defined in `docs/adr/0005-calm-score.md`.** Change the ADR, the values and the tests together.
 - **Never match roads between two graphs by position.** Projecting a graph can reorder its roads; use `(u, v, key)` or `street_key`.
-- **Do not call TomTom.** See `docs/adr/0003-no-live-traffic-yet.md`.
+- **Do not call TomTom**, except in `try_tomtom_speeds.py`, which the user runs by hand. See `docs/adr/0003-no-live-traffic-yet.md`.
 - **Use `iter_streets` to visit roads.** OSMnx stores a two-way street as two directed edges.
 - **`from __future__ import annotations`** is used in every module.
 - **Output goes to `output/`**, downloads to `cache/`.

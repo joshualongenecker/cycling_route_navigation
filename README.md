@@ -127,6 +127,19 @@ python score_roads.py                               # uses output/roads_no_dead_
 
 Road graphs made before this script was added have no bike lane data. Run `generate_map.py` and `prune_dead_end_roads.py` again to include it.
 
+### try_tomtom_speeds.py
+
+A trial that compares how fast people really drive, according to TomTom, with the speed limits we have. It covers a small area, prints the result, and doesn't save TomTom's data or change any scores.
+
+**Usage:**
+
+```bash
+python try_tomtom_speeds.py                         # Highlands, 18 requests
+python try_tomtom_speeds.py --lat 38.17 --lon -85.52
+```
+
+It asks for your TomTom API key without showing it, or reads `TOMTOM_TRAFFIC_API_KEY`.
+
 ## Output
 
 Files are saved next to the generated map, in `output/` by default:
